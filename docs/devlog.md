@@ -1,0 +1,10 @@
+- [x] 26.05.26	startup, made project folders, pyenv ..
+- [x] 26.05.26	made a flowchart in flow.md
+- [x] 26.05.26	used page to generating py files, borrow u_canvasDragable
+- [x] 27.05.26	developement of ideas.md file
+- [x] 27.05.26	developement of a devlog.md file
+- [x] 28.05.26	developement of a /u_gripHandles
+- [x] 29.05.26	developement of a /u_snapModeTest
+- [x] 30.05.26	developement of a /u_område til tag
+- [x] 31.05.26	developement of a /u_gridpoint
+- [x] 31.05.26	developement of a /u_pilot

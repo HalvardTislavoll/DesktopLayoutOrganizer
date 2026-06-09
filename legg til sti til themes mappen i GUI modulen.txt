@@ -1,0 +1,7 @@
+"Endre 'themes' til '/home/halvard/Python/assets/themes'  (full path) i _style_code() funksjonen i GUI modulen"
+
+def _style_code():
+    global _style_code_ran
+    if _style_code_ran: return        
+    try: DesktopLayoutOrganizer_support.root.tk.call('source',
+                os.path.join(_location, '/home/halvard/Python/assets/themes', 'notsodark.tcl'))

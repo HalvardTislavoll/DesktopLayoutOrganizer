@@ -1,0 +1,26 @@
+[
+    {
+        "x": 0,
+        "y": 880,
+        "w": 1920,
+        "h": 200,
+        "name": "protected_zone_1",
+        "type": "void"
+    },
+    {
+        "x": 1720,
+        "y": 0,
+        "w": 200,
+        "h": 200,
+        "name": "protected_zone_2",
+        "type": "void"
+    },
+    {
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 880,
+        "name": "protected_zone_3",
+        "type": "void"
+    }
+]

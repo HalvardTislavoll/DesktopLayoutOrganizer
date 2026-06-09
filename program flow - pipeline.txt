@@ -1,0 +1,57 @@
+in main
+in startup
+in init_globals
+in detect_screen_resolution
+in init_variables
+in snap_shot
+in init_bindings
+in give_system_info
+----------------------------------------------------- 
+
+in read_text_file_lines
+
+2026-6-8
+   GUI is constructed using page version 8.2g
+   This support module has been developed in collaboration with Gemini 3.5 Flash
+   Current path: /home/halvard/Python/src/DesktopLayoutOrganizer/DesktopLayoutOrganizer_support.py
+   Python ver. : 3.12.3
+   File        : "DesktopLayoutOrganizer_support.py" is running
+   Start time  : 10:03:38
+   © Copyright : Halvard Tislavoll, 2026
+   Licence     : MIT
+----------------------------------------------------- 
+
+in draw_grid
+in menu_state
+in load_void_zones
+in draw_object
+in draw_grips
+in create_grip
+in create_grip
+in create_grip
+in create_grip
+in draw_object
+in draw_grips
+in create_grip
+in create_grip
+in create_grip
+in create_grip
+in draw_object
+in draw_grips
+in create_grip
+in create_grip
+in create_grip
+in create_grip
+Suksess: Lastet inn 3 soner fra JSON.
+pilot_support.on_TBtnExit
+in cleanUp
+in save_void_zones
+Void zones successfully saved to JSON.
+===================================================== 
+
+in remove_tmp_file
+   Temperary file is removed 
+   finish time : 10:03:40
+   time used   : 00:00:02
+Done.
+
