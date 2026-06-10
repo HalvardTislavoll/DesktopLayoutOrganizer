@@ -1,0 +1,3 @@
+$ pyenv virtualenv 3.12.3 DesktopLayoutOrganizer
+$ pyenv activate DesktopLayoutOrganizer
+(DesktopLayoutOrganizer) halvard@halvard-HP-EliteBook-8770w:~/Python/src/DesktopLayoutOrganizer$ geany&
